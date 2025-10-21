@@ -1,0 +1,25 @@
+body{
+    width: 1619px;
+    height: 2841px;
+    background-color: rgb(255, 255, 255);
+}
+.section_1_maintext{
+
+
+    position: absolute;
+    left: 13.1%;
+    right: 71.97%;
+    top: 11%;
+    bottom: 86.1%;
+    mix-blend-mode: normal;
+
+}
+.section_1_secondtext{
+    position: absolute;
+    left: 13.01%;
+    right: 64.75%;
+    top: 16.5%;
+    bottom: 79.72%;
+    mix-blend-mode: normal;
+
+}
