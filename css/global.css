@@ -1,0 +1,46 @@
+body{
+    width: 1619px;
+    height: 2841px;
+    background-color: rgb(255, 255, 255);
+    margin: 0; }
+
+.container {
+  width: 1600px;
+  margin: 0 auto;
+}
+
+
+
+
+/* Trafalgar Layout CSS - editable version */
+
+/* Trafalgar Layout CSS - editable version */
+
+:root{
+  --bg: #f7fbff;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #2b8cf3;
+  --radius: 14px;
+  --container: 1100px;
+  --shadow: 0 8px 20px rgba(16,24,40,0.06);
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body{
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg);
+  color:#0f172a;
+  -webkit-font-smoothing:antialiased;
+  padding:32px 20px;
+}
+
+.container{
+  max-width: var(--container);
+  margin:0 auto;
+}

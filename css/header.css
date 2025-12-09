@@ -1,0 +1,30 @@
+.header__title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    line-height: 30px; 
+    font-size: 24px; 
+    font-weight: 700;
+    color: #233348;
+}
+
+.header__logo-title {
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 33px;
+    mix-blend-mode: normal;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #6c6c6c;
+  font-size: 16px;
+}
