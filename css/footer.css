@@ -1,0 +1,15 @@
+footer {
+    background: #458ff6;
+    color: white;
+    padding: 30px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+}
+
+    footer nav a {
+        margin-left: 20px;
+        color: white;
+        text-decoration: none;
+    }

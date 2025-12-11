@@ -1,112 +1,59 @@
-.articles__title{
-  font-size:22px;
-  font-weight:700;
-  margin-bottom:24px;
-}
-
-.articles__list{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:22px;
-}
-
-.article{
-  background:var(--card);
-  border-radius:12px;
-  overflow:hidden;
-  box-shadow: var(--shadow);
-  text-align:left;
-}
-
-.article__img{
-  height:160px;
-  background:#eef4fb;
-}
-
-.article__title{
-  font-size:16px;
-  margin:14px 16px 8px;
-}
-
-.article__text{
-  color:var(--muted);
-  font-size:14px;
-  margin:0 16px 12px;
-}
-
-.article__link{
-  display:inline-block;
-  margin:0 16px 18px;
-  color:var(--accent);
-  text-decoration:none;
-  font-weight:600;
-}
-
-.articles__btn{
-  margin-top:18px;
-  padding:10px 22px;
-  border-radius:999px;
-  border:1px solid #d9e8ff;
-  background:white;
-  color:var(--accent);
-  cursor:pointer;
-}
 .articles {
-  text-align: center;
-  padding: 50px 80px;
+    text-align: center;
+    padding: 50px 80px;
 }
 
-.articles h2 {
-  font-size: 32px;
-  margin-bottom: 40px;
-  color: #233348;
-}
+    .articles h2 {
+        font-size: 32px;
+        margin-bottom: 40px;
+        color: #233348;
+    }
 
 .articles-list {
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  margin-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
 }
 
 article {
-  background: #fff;
-  padding: 20px;
-  border-radius: 8px;
-  width: 280px;
-  text-align: left;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    width: 280px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
 }
 
 .article-image img {
-  width: 100%;
-  border-radius: 8px;
-  margin-bottom: 15px;
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
 }
 
 article h3 {
-  font-size: 18px;
-  color: #233348;
-  margin-bottom: 10px;
+    font-size: 18px;
+    color: #233348;
+    margin-bottom: 10px;
 }
 
 article p {
-  font-size: 14px;
-  color: #7d7987;
-  margin-bottom: 10px;
+    font-size: 14px;
+    color: #7d7987;
+    margin-bottom: 10px;
 }
 
 article a {
-  font-size: 14px;
-  color: #458ff6;
-  text-decoration: none;
+    font-size: 14px;
+    color: #458ff6;
+    text-decoration: none;
 }
 
 .articles button {
-  padding: 12px 32px;
-  border-radius: 25px;
-  border: 1px solid #458ff6;
-  background: white;
-  color: #458ff6;
-  cursor: pointer;
+    padding: 12px 32px;
+    border-radius: 25px;
+    border: 1px solid #458ff6;
+    background: white;
+    color: #458ff6;
+    cursor: pointer;
 }
