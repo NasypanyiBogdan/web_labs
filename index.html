@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab. №4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="nav-section">
+            <span class="brand">My Printers</span>
+            <nav class="nav-links">
+                <a href="#" id="nav-view" class="active" onclick="showPage('view')">My Printers</a>
+                <a href="#" id="nav-create" onclick="showPage('create')">Create Printer</a>
+            </nav>
+        </div>
+        
+        <div class="search-section" id="search-section">
+            <input type="text" id="searchInput" placeholder="Type something..." class="search-input">
+            <button id="searchBtn" class="btn btn-blue">Search</button>
+            <button id="clearBtn" class="btn btn-red-outline">Clear</button>
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <aside class="sidebar" id="sidebar">
+            <h2>Manage printers</h2>
+            <div class="control-group">
+                <div class="sort-wrapper">
+                    <label for="sortToggle">Sort by Price</label>
+                    <label class="switch">
+                        <input type="checkbox" id="sortToggle">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+            <hr>
+            <div class="control-group">
+                <h3>Count total price:</h3>
+                <button id="countBtn" class="btn btn-blue count-btn">Count</button>
+                <div class="total-result">
+                    Total: <span id="totalPriceDisplay">0</span> UAH
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            
+            <section id="view-page">
+                <h2 id="no-items-msg" style="display: none; text-align: center; color: #888;">No printers found. Create one!</h2>
+                <ul id="printerGrid" class="grid">
+                    </ul>
+            </section>
+
+            <section id="create-page" class="form-page hidden">
+                <div class="form-container">
+                    <h1>Create Printer</h1>
+                    <form id="createForm">
+                        <div class="form-group">
+                            <label>Title (Model Name)</label>
+                            <input type="text" id="create-name" placeholder="E.g. Canon Pixma" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Print Speed (pages/min)</label>
+                            <input type="number" id="create-speed" placeholder="E.g. 25" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Price (UAH)</label>
+                            <input type="number" id="create-price" placeholder="E.g. 5000" required>
+                        </div>
+                        <button type="submit" class="btn btn-blue btn-block">Submit</button>
+                    </form>
+                </div>
+            </section>
+
+            <section id="edit-page" class="form-page hidden">
+                <div class="form-container">
+                    <h1>Edit Printer</h1>
+                    <form id="editForm">
+                        <input type="hidden" id="edit-id"> <div class="form-group">
+                            <label>Title (Model Name)</label>
+                            <input type="text" id="edit-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Print Speed (pages/min)</label>
+                            <input type="number" id="edit-speed" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Price (UAH)</label>
+                            <input type="number" id="edit-price" required>
+                        </div>
+                        <button type="submit" class="btn btn-blue btn-block">Edit</button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
