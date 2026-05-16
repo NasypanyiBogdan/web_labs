@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lab. №3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="nav-section">
+            <span class="brand">My Printers</span>
+            <nav class="nav-links">
+                <a href="#" class="active">All Printers</a>
+                <a href="#">Create Printer</a>
+            </nav>
+        </div>
+        
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Type something..." class="search-input">
+            <button id="searchBtn" class="btn btn-blue">Search</button>
+            <button id="clearBtn" class="btn btn-red-outline">Clear</button>
+        </div>
+    </header>
+
+    <div class="main-container">
+        
+        <aside class="sidebar">
+            <h2>Manage printers</h2>
+            
+            <div class="control-group">
+                <div class="sort-wrapper">
+                    <label for="sortToggle">Sort by Price</label>
+                    <label class="switch">
+                        <input type="checkbox" id="sortToggle">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="control-group">
+                <h3>Count total price:</h3>
+                <button id="countBtn" class="btn btn-blue count-btn">Count</button>
+                <div class="total-result">
+                    Total: <span id="totalPriceDisplay">0</span> UAH
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            <ul id="printerGrid" class="grid">
+                </ul>
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
