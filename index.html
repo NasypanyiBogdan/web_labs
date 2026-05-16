@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trafalgar</title>
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/mobile-apps.css">
+    <link rel="stylesheet" href="styles/articles.css">
+    <link rel="stylesheet" href="styles/testimonials.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <img src="img/logo.png" alt="Trafalgar Logo" class="logo__img">
+            </a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+            <span class="hamburger"></span>
+        </button>
+            <nav class="nav" id="navMenu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#" class="nav__link nav__link--active">Home</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Find a doctor</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Apps</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Testimonials</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">About us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="mobile-apps">
+            <div class="container mobile-apps__container">
+                <div class="mobile-apps__content">
+                    <h2 class="section-title">Download our<br>mobile apps</h2>
+                    <div class="section-divider section-divider--left"></div>
+                    <p class="mobile-apps__text">Our dedicated patient engagement app and web portal allow you to access information instantaneously (no tedeous form, long calls, or administrative hassle) and securely</p>
+                    <img src="img/mobile-apps_dots.png" alt="" class="mobile-apps__bg-dots">
+                    <button class="btn btn--outline">Download <span style="font-size: 18px; margin-left: 5px;">↓</span></button>
+                </div>
+                <div class="mobile-apps__image-wrapper">
+                    <img src="img/illustration sec3.png" alt="Download apps" class="mobile-apps__img">
+                </div>
+            </div>
+        </section>
+
+        <section class="articles">
+            <div class="container">
+                <div class="articles__header">
+                    <h2 class="section-title">Check out our latest article</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="articles__grid">
+                    <img src="img/articles_bg-dots.png" alt="" class="articles__bg-dots">
+                    <article class="article-card">
+                        <img src="img/article01.png" alt="Disease detection" class="article-card__img">
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">Disease detection, check up in the laboratory</h3>
+                            <p class="article-card__desc">In this case, the role of the health laboratory is very important to do a disease detection...</p>
+                            <a href="#" class="article-card__link">Read more ➝</a>
+                        </div>
+                    </article>
+                    <article class="article-card">
+                        <img src="img/article02.png" alt="Herbal medicines" class="article-card__img">
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">Herbal medicines that are safe for consumption</h3>
+                            <p class="article-card__desc">Herbal medicine is very widely used at this time because of its very good for your health...</p>
+                            <a href="#" class="article-card__link">Read more ➝</a>
+                        </div>
+                    </article>
+                    <article class="article-card">
+                        <img src="img/article03.png" alt="Natural care" class="article-card__img">
+                        <div class="article-card__content">
+                            <h3 class="article-card__title">Natural care for healthy facial skin</h3>
+                            <p class="article-card__desc">A healthy lifestyle should start from now and also for your skin health. There are some...</p>
+                            <a href="#" class="article-card__link">Read more ➝</a>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="articles__footer">
+                    <button class="btn btn--outline">View all</button>
+                </div>
+            </div>
+            <img src="img/bg-shape.png" alt="" class="articles__bg-shape">
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <div class="testimonials__card">
+                    <h2 class="testimonials__title">What our customer are saying</h2>
+                    <div class="section-divider section-divider--white"></div>
+                    
+                    <div class="testimonials__content">
+                        <div class="testimonials__user">
+                            <div class="testimonials__avatar-wrapper">
+                                <img src="img/Edward-avatar.png" alt="User" class="testimonials__avatar">
+                            </div>
+                            <div class="testimonials__info">
+                                <h4 class="testimonials__name">Edward Newgate</h4>
+                                <p class="testimonials__role">Founder Circle</p>
+                            </div>
+                        </div>
+
+                        <div class="testimonials__quote">
+                            <p>“Our dedicated patient engagement app and web portal allow you to access information instantaneously (no tedeous form, long calls, or administrative hassle) and securely”</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials__dots">
+                    <img src="img/Left.png" class="testimonials__left">
+                    <span class="dot dot--active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <img src="img/Right.png" class="testimonials__right">
+                </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__col footer__col--info">
+                <a href="#" class="logo logo--white">
+                    <img src="img/trafalgar.png" alt="Trafalgar Logo" class="logo__footer">
+                </a>
+            </div>
+            
+            <div class="footer__col">
+                <h4 class="footer__title">Company</h4>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Region</h4>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Help</h4>
+            </div>
+        </div>
+        
+        <img src="img/footer_bg-dots.png" alt="" class="footer__bg-dots">
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
