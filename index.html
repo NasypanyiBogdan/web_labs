@@ -1,118 +1,104 @@
-<!doctype html>
-<html lang="uk">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Trafalgar Layout</title>
-    <!-- <link rel="stylesheet" href="style.css"> -->
-    <link rel="stylesheet" href="css/normalize.min.css">
-    <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/header.css">
-    <link rel="stylesheet" href="css/hero.css">
-    <link rel="stylesheet" href="css/latest-article.css">
-    <link rel="stylesheet" href="css/testimonials.css">
-    <link rel="stylesheet" href="css/footer.css">
-
+    <meta charset="UTF-8">
+    <title>Lab. №5</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Header -->
-  <header>
-    
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Find a doctor</a>
-      <a href="#">Apps</a>
-      <a href="#">Testimonials</a>
-      <a href="#">About us</a>
-    </nav>
-    <div class="header__title" >
-      <svg width="41" height="41" viewBox="0 0 41 41" fill="none">
-        <circle cx="20.5" cy="20.5" r="20.5" fill="#458FF6"/>
-          <text class="header__logo-title" x="20.5" y="23.5" text-anchor="middle" alignment-baseline="middle" fill="#fff">T</text>
-      </svg>
-      Trafalgar
-    </div>
-    <img src="./images/service-element.svg" class="service-decoration">
-
-
-  </header>
-
-  <!-- Hero Section -->   
-  <section class="hero">
-    <div class="hero-text">
-      <h1>Download our mobile apps</h1>
-      <p>
-        Our dedicated patient engagement app and
-        web portal allow you to access information instantly and securely.
-        Download now to start your journey.
-      </p>
-      <button>Download</button>
-    </div>
-    <div class="hero__img">
-      <img src="/images/header1.png" alt=""><!-- Image goes here -->
-    </div>
-  </section>
-
-  <!-- Articles Section -->
-  <section class="articles">
-    <h2>Check out our latest article</h2>
-    <div class="articles-list">
-      <article>
-        <div class="article-image">
-          <img src="/images/disease.png" alt="">
+    <header class="top-bar">
+        <div class="nav-section">
+            <span class="brand">My Printers</span>
+            <nav class="nav-links">
+                <a href="#" id="nav-view" class="active" onclick="showPage('view')">My Printers</a>
+                <a href="#" id="nav-create" onclick="showPage('create')">Create Printer</a>
+            </nav>
         </div>
-        <h3>Disease detection, check up in the laboratory</h3>
-        <p>A brief description about the article goes here.</p>
-        <a href="#">Read more</a>
-      </article>
-
-      <article>
-        <div class="article-image">
-          <img src="/images/herbal.png" alt="">
+        
+        <div class="search-section" id="search-section">
+            <input type="text" id="searchInput" placeholder="Type something..." class="search-input">
+            <button id="searchBtn" class="btn btn-blue">Search</button>
+            <button id="clearBtn" class="btn btn-red-outline">Clear</button>
         </div>
-        <h3>Herbal medicines that are safe</h3>
-        <p>A brief description about the article goes here.</p>
-        <a href="#">Read more</a>
-      </article>
+    </header>
 
-      <article>
-        <div class="article-image">
-          <img src="/images/natural.png" alt="">
-        </div>
-        <h3>Natural care for healthy facial skin</h3>
-        <p>A brief description about the article goes here.</p>
-        <a href="#">Read more</a>
-      </article>
+    <div class="main-container">
+        
+        <aside class="sidebar" id="sidebar">
+            <h2>Manage printers</h2>
+            <div class="control-group">
+                <div class="sort-wrapper">
+                    <label for="sortToggle">Sort by Price</label>
+                    <label class="switch">
+                        <input type="checkbox" id="sortToggle">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+            <hr>
+            <div class="control-group">
+                <h3>Count total price:</h3>
+                <button id="countBtn" class="btn btn-blue count-btn">Count</button>
+                <div class="total-result">
+                    Total: <span id="totalPriceDisplay">0</span> UAH
+                </div>
+            </div>
+        </aside>
+
+        <main class="content-area">
+            
+            <section id="view-page">
+                <h2 id="no-items-msg" style="display: none; text-align: center; color: #888;">No printers found. Create one!</h2>
+                <ul id="printerGrid" class="grid">
+                    </ul>
+            </section>
+
+            <section id="create-page" class="form-page hidden">
+                <div class="form-container">
+                    <h1>Create Printer</h1>
+                    <form id="createForm">
+                        <div class="form-group">
+                            <label>Title (Model Name)</label>
+                            <input type="text" id="create-name" placeholder="E.g. Canon Pixma" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Print Speed (pages/min)</label>
+                            <input type="number" id="create-speed" placeholder="E.g. 25" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Price (UAH)</label>
+                            <input type="number" id="create-price" placeholder="E.g. 5000" required>
+                        </div>
+                        <button type="submit" class="btn btn-blue btn-block">Submit</button>
+                    </form>
+                </div>
+            </section>
+
+            <section id="edit-page" class="form-page hidden">
+                <div class="form-container">
+                    <h1>Edit Printer</h1>
+                    <form id="editForm">
+                        <input type="hidden" id="edit-id"> <div class="form-group">
+                            <label>Title (Model Name)</label>
+                            <input type="text" id="edit-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Print Speed (pages/min)</label>
+                            <input type="number" id="edit-speed" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Price (UAH)</label>
+                            <input type="number" id="edit-price" required>
+                        </div>
+                        <button type="submit" class="btn btn-blue btn-block">Edit</button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
     </div>
 
-    <button>View all</button>
-  </section>
-
-  <!-- Testimonials Section -->
-  <section class="testimonials">
-    <h2>What our customer are saying</h2>
-    <div class="testimonial-card">
-      <div class="person-image">
-        <img src="/images/blackdude.png" alt="">
-      </div>
-      <div class="text">
-        <h3>Edward Newgate</h3>
-        <span>Founder Circle</span>
-        <p>“Your dedication patient engagement app and web portal is just amazing. Smooth workflow and secure.”</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <div class="footer-logo">Trafalgar</div>
-    <nav>
-      <a href="#">Company</a>
-      <a href="#">Region</a>
-      <a href="#">Help</a>
-    </nav>
-  </footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
